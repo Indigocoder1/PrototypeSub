@@ -6,7 +6,6 @@ using HarmonyLib;
 using Nautilus.Handlers;
 using PrototypeSubMod.Commands;
 using PrototypeSubMod.Compatibility;
-using PrototypeSubMod.Patches;
 using PrototypeSubMod.PowerSystem;
 using PrototypeSubMod.Registration;
 using PrototypeSubMod.SaveData;
@@ -54,7 +53,7 @@ namespace PrototypeSubMod
     {
         private const string GUID = "com.prototech.prototypesub";
         private const string pluginName = "Prototype Sub";
-        private const string versionString = "2.1.0";
+        private const string versionString = "2.1.1";
 
         public new static ManualLogSource Logger { get; private set; }
 
