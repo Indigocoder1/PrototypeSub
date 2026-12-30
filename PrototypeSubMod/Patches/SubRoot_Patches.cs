@@ -56,6 +56,8 @@ internal class SubRoot_Patches
     [HarmonyPatch(nameof(SubRoot.UpdateLighting)), HarmonyPrefix]
     private static bool UpdateLighting_Prefix(SubRoot __instance)
     {
+        if (__instance.isBase) return true;
+        
         var lightingControllerManager = __instance.GetComponentInChildren<LightingControllerManager>();
         if (lightingControllerManager == null) return true;
 
