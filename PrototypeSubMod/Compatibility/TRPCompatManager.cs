@@ -8,7 +8,7 @@ internal static class TRPCompatManager
         {
             if (!_trpInitted)
             {
-                _trpInstalled = BepInEx.Bootstrap.Chainloader.PluginInfos.ContainsKey("com.lee23.theredplague");
+                _trpInstalled = BepInEx.Bootstrap.Chainloader.PluginInfos.ContainsKey("com.theplaguespreads.theredplague");
                 _trpInitted = true;
             }
 
