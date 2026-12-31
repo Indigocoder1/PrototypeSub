@@ -38,9 +38,9 @@ using Nautilus.FMod;
 namespace PrototypeSubMod
 {
     [BepInPlugin(GUID, pluginName, versionString)]
-    [BepInDependency("com.snmodding.nautilus", "1.0.0.49")]
-    [BepInDependency("com.indigocoder.sublibrary", "1.7.6")]
-    [BepInDependency("Esper89.TerrainPatcher", "1.2.2")]
+    [BepInDependency("com.snmodding.nautilus", "1.0.0.57")]
+    [BepInDependency("com.indigocoder.sublibrary", "1.7.13")]
+    [BepInDependency("Esper89.TerrainPatcher", "1.3.1")]
     [BepInDependency("Indigocoder.SuitLib", "2.0.0")]
     [BepInDependency("ArchitectsLibrary", BepInDependency.DependencyFlags.SoftDependency)]
     [BepInDependency("com.lee23.theredplague", BepInDependency.DependencyFlags.SoftDependency)]
