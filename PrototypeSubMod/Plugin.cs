@@ -43,7 +43,7 @@ namespace PrototypeSubMod
     [BepInDependency("Esper89.TerrainPatcher", "1.3.1")]
     [BepInDependency("Indigocoder.SuitLib", "2.0.0")]
     [BepInDependency("ArchitectsLibrary", BepInDependency.DependencyFlags.SoftDependency)]
-    [BepInDependency("com.lee23.theredplague", BepInDependency.DependencyFlags.SoftDependency)]
+    [BepInDependency("com.theplaguespreads.theredplague", BepInDependency.DependencyFlags.SoftDependency)]
     [BepInDependency("com.danithedani.deepercreatures", BepInDependency.DependencyFlags.SoftDependency)]
     [BepInDependency("com.lee23.epicweather", BepInDependency.DependencyFlags.SoftDependency)]
     [BepInDependency("com.aci.thesilence", BepInDependency.DependencyFlags.SoftDependency)]
