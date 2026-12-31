@@ -3,22 +3,22 @@
   "name": "The Prototype",
   "supportedGameId": "subnautica",
   "dependencies": {
-    "2.1.1": [
+    "2.1.2": [
       {
         "modId": 30,
-        "fromRelease": "1.0.0-pre.49"
+        "fromRelease": "1.0.0-pre.57"
       },
       {
         "modId": 56,
-        "fromRelease": "v1.2.2"
+        "fromRelease": "v1.3.1"
       },
       {
         "modId": 131,
-        "fromRelease": "v1.7.6"
+        "fromRelease": "v1.7.13"
       },
       {
         "modId": 132,
-        "fromRelease": "v1.1.7"
+        "fromRelease": "v2.0.0"
       }
     ]
   },
